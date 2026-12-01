@@ -1,6 +1,27 @@
 {
-    "last_run": "2026-11-30",
+    "last_run": "2026-12-01",
     "reported_items": [
+        {
+            "date_reported": "2026-12-01",
+            "id": "analytics-compliance-api-projects-sonnet45-retired-opus48-fast-removed-nov30",
+            "title": "Platform 30/nov — Analytics API /v1/organizations/analytics/projects, Compliance API cobre novos projects (is_coordinated, chan_), Sonnet 4.5 aposentado (erro na API), fast mode do Opus 4.8 removido (erro)",
+            "published_date": "2026-11-30",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-01",
+            "id": "projects-beta-team-enterprise-default-on-dec9-nov30",
+            "title": "Projects (beta) nova versão para Team/Enterprise — owner ativa em Organization settings; Team ativa por padrão em 9/dez salvo 'Keep disabled'",
+            "published_date": "2026-11-30",
+            "url": "https://support.claude.com/en/articles/12138966-release-notes"
+        },
+        {
+            "date_reported": "2026-12-01",
+            "id": "claude-code-2-1-333-review-md-builtin-plugins-tab-spend-limit-nov30",
+            "title": "Claude Code 2.1.333 — /code-review segue REVIEW.md da branch padrão, aba Built-in em /plugin (mostra o que a org trava), gateway 429 com spend_limit_reached, SDK encerra background ao sumir o host, --allowedTools exige lista em um valor, 163 fixes",
+            "published_date": "2026-11-30",
+            "url": "https://code.claude.com/docs/en/changelog"
+        },
         {
             "date_reported": "2026-11-26",
             "id": "enterprise-frontier-safeguards-zdr-beta-nov23",
@@ -399,27 +420,6 @@
             "title": "Nova API versão 2026-10-21 + SDKs 2.0.0 com breaking changes e licença Apache 2.0 (Python, TypeScript, Go, ant CLI); enforcement_status/enforcement_actions em User Profiles",
             "published_date": "2026-10-21",
             "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-10-22",
-            "id": "claude-duet-proactive-agent-research-preview-oct21",
-            "title": "Claude Duet research preview — agente proativo para Pro/Max EUA (iOS/Android/browser, lista de espera); roda Opus 5.5, monitora Gmail/Slack/QuickBooks/Stripe/Shopify em background, pede aprovação antes de agir",
-            "published_date": "2026-10-21",
-            "url": "https://9to5mac.com/2026/10/21/anthropic-takes-on-chatgpt-dots-and-meta-muse-with-claude-duet/"
-        },
-        {
-            "date_reported": "2026-10-22",
-            "id": "claude-security-enterprise-public-beta-mcp-25k-credits-oct21",
-            "title": "Claude Security — Enterprise public beta: varredura contínua de repos, bases de conhecimento de equipe, threat models, severity ratings, API, conector MCP, RBAC; $25K/mês em créditos até 31/dez",
-            "published_date": "2026-10-21",
-            "url": "https://releasebot.io/updates/anthropic/claude"
-        },
-        {
-            "date_reported": "2026-10-22",
-            "id": "claude-code-2-1-307-safety-event-otel-api-version-review-stop-oct21",
-            "title": "Claude Code 2.1.307 — claude_code.safety_event OTel para tool calls bloqueadas, /claude-api api-version, @claude review stop, checkout hooks 30min timeout, retry em tool calls mal parseadas, 26 fixes",
-            "published_date": "2026-10-21",
-            "url": "https://code.claude.com/docs/en/changelog"
         }
     ]
 }
