@@ -1,6 +1,20 @@
 {
-    "last_run": "2026-12-01",
+    "last_run": "2026-12-02",
     "reported_items": [
+        {
+            "date_reported": "2026-12-02",
+            "id": "claude-code-2-1-334-model-search-autocompact-400k-dec1",
+            "title": "Claude Code 2.1.334 — busca em /model, linha Auto-compact em /config, threshold padrão de auto-compact ~400K em modelos 1M (rollout), fix de hooks SessionStart de plugins e worktrees no branch errado",
+            "published_date": "2026-12-01",
+            "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+            "date_reported": "2026-12-02",
+            "id": "managed-agents-bedrock-beta-dec1",
+            "title": "Claude Managed Agents em beta no Amazon Bedrock — AWS opera e cobra, acesso via IAM",
+            "published_date": "2026-12-01",
+            "url": "https://platform.claude.com/docs/en/managed-agents/amazon-bedrock"
+        },
         {
             "date_reported": "2026-12-01",
             "id": "analytics-compliance-api-projects-sonnet45-retired-opus48-fast-removed-nov30",
@@ -405,20 +419,6 @@
             "id": "claude-models-google-cloud-anthropic-managed-fast-mode-opus55-oct22",
             "title": "Claude Models on Google Cloud (Anthropic managed) — Claude API via IAM + Google Cloud Marketplace; Fast mode para Opus 5.5 no GCP",
             "published_date": "2026-10-22",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-10-23",
-            "id": "agent-skills-agentic-ai-foundation-donation-oct22",
-            "title": "Anthropic doa Agent Skills à Agentic AI Foundation (Linux Foundation) — padrão open-source para skills de agentes, 70+ plataformas adotantes desde dez/2025",
-            "published_date": "2026-10-22",
-            "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation"
-        },
-        {
-            "date_reported": "2026-10-22",
-            "id": "api-sdk-2-0-0-breaking-apache2-oct21",
-            "title": "Nova API versão 2026-10-21 + SDKs 2.0.0 com breaking changes e licença Apache 2.0 (Python, TypeScript, Go, ant CLI); enforcement_status/enforcement_actions em User Profiles",
-            "published_date": "2026-10-21",
             "url": "https://platform.claude.com/docs/en/release-notes/overview"
         }
     ]
