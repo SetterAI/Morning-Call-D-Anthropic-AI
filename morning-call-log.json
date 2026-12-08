@@ -1,6 +1,20 @@
 {
-    "last_run": "2026-12-07",
+    "last_run": "2026-12-08",
     "reported_items": [
+        {
+            "date_reported": "2026-12-08",
+            "id": "claude-code-2-1-339-haiku55-cloud-remote-control-dec7",
+            "title": "Claude Code 2.1.339 — Haiku 5.5 em Bedrock/Vertex/Foundry, aviso ao continuar sessão em outra conta/org, binários AOT (breaking), Remote Control pergunta antes de ligar, auto mode pergunta em vez de recusar, self-hosted runner --trust-workspace false breaking",
+            "published_date": "2026-12-07",
+            "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+            "date_reported": "2026-12-08",
+            "id": "claude-tag-github-read-only-team-enterprise-dec7",
+            "title": "Claude Tag — acesso somente leitura ao GitHub para Team/Enterprise (admin)",
+            "published_date": "2026-12-07",
+            "url": "https://claude.com/changelog"
+        },
         {
             "date_reported": "2026-12-07",
             "id": "inference-hooks-file-checks-beta-enterprise-dec4",
@@ -406,20 +420,6 @@
             "title": "Anthropic deposita S-1 na SEC — IPO no Nasdaq (ticker ANT), Goldman Sachs + Morgan Stanley como underwriters, valuation estimado US$1,8–2 tri",
             "published_date": "2026-10-26",
             "url": "https://www.anthropic.com/news/s1-sec"
-        },
-        {
-            "date_reported": "2026-10-27",
-            "id": "claude-code-2-1-311-ultrathink-api-xhigh-mcp-fix-vscode-oct26",
-            "title": "Claude Code 2.1.311 — ultrathink xhigh effort via API (Opus/Sonnet/Haiku/Fable 5.1), self-hosted runner hold-idle-file, fix interrupt MCP server sem resposta, VS Code syntax coloring, 56 bug fixes",
-            "published_date": "2026-10-26",
-            "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-10-27",
-            "id": "openai-gpt61-terra-computer-use-3x-faster-50pct-cheaper-oct26",
-            "title": "OpenAI GPT-6.1 Terra — computer use 3× mais rápido, $1/$5 por MTok (50% mais barato que Terra anterior), API gpt-6.1-terra disponível",
-            "published_date": "2026-10-26",
-            "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/"
         }
     ]
 }
