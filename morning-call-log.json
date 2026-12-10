@@ -1,6 +1,41 @@
 {
-    "last_run": "2026-12-09",
+    "last_run": "2026-12-10",
     "reported_items": [
+        {
+            "date_reported": "2026-12-09",
+            "id": "claude-code-2-1-341-customheadershelper-sandbox-credentials-account-switch-dec9",
+            "title": "Claude Code 2.1.341 — customHeadersHelper, sandbox não lê logins salvos por padrão, claude -p exige --allow-account-switch, 56 fixes",
+            "published_date": "2026-12-09",
+            "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+            "date_reported": "2026-12-09",
+            "id": "async-tools-messages-api-managed-agents-dec9",
+            "title": "Async tools GA no claude.ai/Messages API e beta em Managed Agents — tool_result status running, resultado depois",
+            "published_date": "2026-12-09",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-09",
+            "id": "security-center-ga-cmek-m365-write-tools-dec9",
+            "title": "Enterprise 9/dez — Security Center GA, CMEK no Unified Claude, write tools do conector M365 ligando por padrão",
+            "published_date": "2026-12-09",
+            "url": "https://claude.com/changelog"
+        },
+        {
+            "date_reported": "2026-12-09",
+            "id": "managed-agents-permission-policies-pause-connectors-api-dec9",
+            "title": "Managed Agents — permission policies p/ custom tools (auto/always_ask), pause de agente self-hosted; Connectors API (beta) e IP Allowlist via Admin API",
+            "published_date": "2026-12-09",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-09",
+            "id": "claude-explore-artifacts-beta-dec9",
+            "title": "Explore (beta) — página para achar e reaproveitar artifacts de colegas",
+            "published_date": "2026-12-09",
+            "url": "https://claude.com/changelog"
+        },
         {
             "date_reported": "2026-12-09",
             "id": "claude-code-2-1-340-lockedeffortlevel-vertex-google-signin-accept-edits-mv-dec8",
@@ -385,41 +420,6 @@
             "title": "Claude Code 2.1.316 — CLAUDE_CODE_SUBAGENT_EFFORT, pooled_budget no gateway, managed.policy_mode:layered, guardrail.input_tagging Bedrock, VS Code sign-in ao gateway pelo chat panel",
             "published_date": "2026-10-31",
             "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-11-02",
-            "id": "fast-mode-opus48-deprecated-remove-nov30-migrate-opus55",
-            "title": "Fast mode para Claude Opus 4.8 depreciado (Oct 30) — remoção em 30/nov; após remoção retorna erro; migrar para Opus 5.5",
-            "published_date": "2026-10-30",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-10-30",
-            "id": "claude-code-2-1-314-blockwrites-compaction-vs-code-oct30",
-            "title": "Claude Code 2.1.314 — permissions.blockWritesOutsideWorkingDirectories, idle compaction VS Code/Desktop, retry modelo alternativo em flagged requests, 81 fixes",
-            "published_date": "2026-10-30",
-            "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-10-30",
-            "id": "usage-cost-analytics-api-beta-oct29",
-            "title": "Usage & Cost Analytics API (beta) — /v1/organizations/analytics/usage e /cost com filtragem por modelo, workspace, API key e usuário/service account",
-            "published_date": "2026-10-29",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-10-30",
-            "id": "messages-api-128mb-limit-oct28",
-            "title": "Messages API e Token Counting API — limite de requisição aumentado de 32 MB para 128 MB",
-            "published_date": "2026-10-28",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-10-30",
-            "id": "google-gemini-4-carbon-cybersecurity-benchmarks-oct28",
-            "title": "Google Gemini 4 Carbon — #1 no Artificial Analysis Intelligence Index (59 pts), lidera benchmarks de cibersegurança (SEC-bench Pro 88,2%), acesso restrito ao programa Fairwind",
-            "published_date": "2026-10-28",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
         }
     ]
 }
