@@ -1,6 +1,27 @@
 {
-    "last_run": "2026-12-10",
+    "last_run": "2026-12-11",
     "reported_items": [
+        {
+            "date_reported": "2026-12-11",
+            "id": "claude-duet-out-of-preview-team-dec10",
+            "title": "Claude Duet sai de research preview — agente proativo (email/calendário) em Pro, Max, Ultra e Team",
+            "published_date": "2026-12-10",
+            "url": "https://claude.com/changelog"
+        },
+        {
+            "date_reported": "2026-12-11",
+            "id": "project-tags-admin-api-batch-tracing-dec10",
+            "title": "Platform 10/dez — project tags na Admin API (beta) e spans OTel por request em Message Batches",
+            "published_date": "2026-12-10",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-11",
+            "id": "claude-code-2-1-345-workflows-resume-workforce-identity-entra-sandbox-breaking-dec10",
+            "title": "Claude Code 2.1.345 — retomar workflows (p em /workflows), Workforce Identity (Vertex) e Entra ID (Foundry) no /login, webFetchAllowRulesSkipAsk, allowManagedExcludedCommandsOnly, breaking p/ sandbox gerenciado, runners self-hosted e Desktop",
+            "published_date": "2026-12-10",
+            "url": "https://code.claude.com/docs/en/changelog"
+        },
         {
             "date_reported": "2026-12-09",
             "id": "claude-code-2-1-341-customheadershelper-sandbox-credentials-account-switch-dec9",
@@ -399,27 +420,6 @@
             "title": "Text watermark em texto gerado pela Claude API (Nov 3) — Claude Mythos 5, Opus 4.7 e Sonnet 4.6 assinam texto gerado com marca d'água detectável; exceção para temperature/top_p/top_k não-padrão em Sonnet 4.6",
             "published_date": "2026-11-03",
             "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-11-03",
-            "id": "claude-code-2-1-317-cost-report-api-message-threads-otel-agent-sdk-nov03",
-            "title": "Claude Code 2.1.317 — Cost Report API por developer/IdP group, onFailure:block no Agent SDK, 4 novos atributos OTel (plan/seat_type/provider/custom_base_url), 62 bug fixes incluindo MCP Desktop desconectando",
-            "published_date": "2026-11-03",
-            "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-11-03",
-            "id": "message-threads-beta-messages-api-ttft-35pct-nov02",
-            "title": "Message threads (beta) na Messages API — agentes enviam só mensagens novas por turno, TTFT cai ~35% em conversas de 500k–1M tokens; header message-threads-2026-08-12; thread expira 5 min",
-            "published_date": "2026-11-02",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-11-02",
-            "id": "claude-code-2-1-316-subagent-effort-pooled-budget-layered-policy-oct31",
-            "title": "Claude Code 2.1.316 — CLAUDE_CODE_SUBAGENT_EFFORT, pooled_budget no gateway, managed.policy_mode:layered, guardrail.input_tagging Bedrock, VS Code sign-in ao gateway pelo chat panel",
-            "published_date": "2026-10-31",
-            "url": "https://code.claude.com/docs/en/changelog"
         }
     ]
 }
