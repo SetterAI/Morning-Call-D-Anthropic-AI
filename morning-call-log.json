@@ -1,6 +1,34 @@
 {
-    "last_run": "2026-12-14",
+    "last_run": "2026-12-15",
     "reported_items": [
+        {
+            "date_reported": "2026-12-15",
+            "id": "claude-code-2-1-347-eval-builder-mcp-tasks-config-dir-xargs-breaking-dec14",
+            "title": "Claude Code 2.1.347 — /eval-builder (beta) testa /code-review contra PRs passados, MCP tasks p/ chamadas longas, trava de rm em home/disco, breaking: CLAUDE_CONFIG_DIR não carrega ~/.claude, Bash(rm *) não cobre xargs, TLS rejeita certs não-CA",
+            "published_date": "2026-12-14",
+            "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+            "date_reported": "2026-12-15",
+            "id": "plugins-api-ga-enterprise-dec14",
+            "title": "Plugins API GA — sem header beta; admins Enterprise inventariam, publicam versões via pipeline e controlam acesso; content_scan.reason passa a usar underscore",
+            "published_date": "2026-12-14",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-15",
+            "id": "model-router-auto-beta-enterprise-dec14",
+            "title": "Model router (beta) — modo Auto escolhe modelo e esforço por chat novo; admins Enterprise elegíveis",
+            "published_date": "2026-12-14",
+            "url": "https://claude.com/changelog"
+        },
+        {
+            "date_reported": "2026-12-15",
+            "id": "claude-design-built-in-chat-site-closed-dec14",
+            "title": "Claude Design integrado às conversas; site claude.ai/design encerrado em 14/dez",
+            "published_date": "2026-12-14",
+            "url": "https://claude.com/changelog"
+        },
         {
             "date_reported": "2026-12-14",
             "id": "claude-code-2-1-346-mcp-get-redacted-bwrap-otel-sandbox-dec11",
@@ -392,34 +420,6 @@
             "title": "Claude Design/Docs/Slides disponível em qualquer conversa — inclusive no Claude Code e aba Artifacts; rollout gradual para planos Pro e Max",
             "published_date": "2026-11-06",
             "url": "https://releasebot.io/updates/anthropic/claude"
-        },
-        {
-            "date_reported": "2026-11-09",
-            "id": "amazon-ecs-fargate-mcp-server-enterprise-datalake-nov07",
-            "title": "Amazon ECS/Fargate MCP server — gateway centralizado para data lake empresarial via MCP, com Athena SELECT-only e auditoria CloudWatch",
-            "published_date": "2026-11-07",
-            "url": "https://insideai.news/news/agentic-ai/serverless-mcp-server-amazon-ecs-fargate/14642/"
-        },
-        {
-            "date_reported": "2026-11-09",
-            "id": "claude-code-2-1-319-mcp-tasks-terminal-deny-latency-security-nov06",
-            "title": "Claude Code 2.1.319 — MCP tasks em background no terminal, permissions.denyInsteadOfPrompting, /claude-api latency-optimize, security fixes (bash bypass, sed skip, sandbox escape worktree)",
-            "published_date": "2026-11-06",
-            "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-11-09",
-            "id": "enterprise-project-tags-cost-tracking-beta-nov06",
-            "title": "Claude Enterprise: project tags para rastrear custo por código de cobrança/cliente (beta) — organizações podem etiquetar projetos com charge codes ou client-matter numbers",
-            "published_date": "2026-11-06",
-            "url": "https://releasebot.io/updates/anthropic/claude"
-        },
-        {
-            "date_reported": "2026-11-09",
-            "id": "mcp-reference-servers-v2-3-0-allowlist-readonly-timeout-git-nov04",
-            "title": "MCP Reference Servers v2.3.0 — filesystem --read-only, fetch --allowed-hosts com controle de redirecionamentos, timeouts configuráveis, git_merge e git_remote novos",
-            "published_date": "2026-11-04",
-            "url": "https://forkast.news/understanding-the-v2-3-0-mcp-server-release-and-its-granular-controls/"
         }
     ]
 }
