@@ -1,6 +1,34 @@
 {
-    "last_run": "2026-12-21",
+    "last_run": "2026-12-22",
     "reported_items": [
+        {
+            "date_reported": "2026-12-22",
+            "id": "claude-opus-5-6-sonnet-5-6-ga-dec21",
+            "title": "Claude Opus 5.6 ($4/$20) e Sonnet 5.6 ($2/$10) GA, 1M contexto; Enterprise: off até admin habilitar; Opus 5.6 exige retenção 30 dias salvo ZDR elegível",
+            "published_date": "2026-12-21",
+            "url": "https://www.anthropic.com/news"
+        },
+        {
+            "date_reported": "2026-12-22",
+            "id": "api-5-6-breaking-thinking-structured-outputs-dec21",
+            "title": "API 5.6 — thinking sempre ligado e effort medium no Sonnet 5.6, stop_reason schema_enforcement_failed em structured outputs/strict tools, resumos de thinking não streamam, thinking titles (beta)",
+            "published_date": "2026-12-21",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-22",
+            "id": "claude-code-2-1-354-355-dec21",
+            "title": "Claude Code 2.1.354/355 — 5.6 como padrão, sandbox.filesystem.ask, aviso MEMORY.md >200 linhas, SubagentStop revertido (usar PreToolUse em StructuredOutput), 99 fixes",
+            "published_date": "2026-12-21",
+            "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+            "date_reported": "2026-12-22",
+            "id": "academy-enrollments-admin-api-duet-model-picker-dec21",
+            "title": "Claude Academy enrollments na Admin API (Enterprise, escopo read:academy); seletor de modelo/esforço no Duet; fast mode Opus 5.6 no Google Cloud",
+            "published_date": "2026-12-21",
+            "url": "https://claude.com/changelog"
+        },
         {
             "date_reported": "2026-12-21",
             "id": "claude-code-2-1-353-mcp-skills-ga-auto-mode-deny-rules-dec18",
@@ -392,34 +420,6 @@
             "title": "Claude Opus 4.5 depreciado — retirada da API em 22/jan/2027; migrar para Opus 5.5",
             "published_date": "2026-11-23",
             "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-11-25",
-            "id": "claude-code-2-1-332-mcp-skills-beta-preskillshell-hook-nov25",
-            "title": "Claude Code 2.1.332 — skills vindas de MCP servers (beta, menu server:skill), hook PreSkillShellCommand, computer-use nome reservado de skill no Mac, 'routine' renomeado p/ cloud scheduled task, fix SSE MCP",
-            "published_date": "2026-11-25",
-            "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-11-25",
-            "id": "claude-apps-send-save-files-connected-apps-beta-nov24",
-            "title": "Claude apps — enviar/salvar arquivos em apps conectados (beta, rollout gradual); artifacts instaláveis como apps no Mac/Windows (beta); monthly recap inclui Claude Code e Cowork",
-            "published_date": "2026-11-24",
-            "url": "https://support.claude.com/en/articles/12138966-release-notes"
-        },
-        {
-            "date_reported": "2026-11-24",
-            "id": "claude-code-2-1-331-optionaldeps-marketplace-autoupdate-nov30-codemode-bedrock-nov23",
-            "title": "Claude Code 2.1.331 — optionalDependencies em plugin.json, marketplaces gerenciados (extraKnownMarketplaces) com auto-update por padrão a partir de 30/nov, Code Mode em Bedrock/Vertex/Foundry, claude doctor com checagem de API, oidc.groups_jsonpath, 95 fixes (MCP tool calls travando)",
-            "published_date": "2026-11-23",
-            "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-11-23",
-            "id": "claude-code-2-1-330-enterprise-signin-30day-schedules-easel-nov20",
-            "title": "Claude Code 2.1.330 — sign-in em orgs do Enterprise Admin Console aplica settings/gateway da org, scheduled tasks e /loop até 30 dias (antes 7), mod easel de gráficos, mais rm pedem aprovação, deniedMcpServers por nome só oculta o connector claude.ai nomeado, 98 fixes",
-            "published_date": "2026-11-20",
-            "url": "https://code.claude.com/docs/en/changelog"
         }
     ]
 }
