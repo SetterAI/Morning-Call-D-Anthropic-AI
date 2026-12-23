@@ -1,6 +1,34 @@
 {
-    "last_run": "2026-12-22",
+    "last_run": "2026-12-23",
     "reported_items": [
+        {
+            "date_reported": "2026-12-23",
+            "id": "projects-message-each-other-beta-dec22",
+            "title": "Projects podem enviar mensagens entre si (beta, Pro/Max/Ultra)",
+            "published_date": "2026-12-22",
+            "url": "https://claude.com/changelog/projects-can-message-each-other"
+        },
+        {
+            "date_reported": "2026-12-23",
+            "id": "resumable-messages-beta-dec22",
+            "title": "Resumable Messages (beta) — token de retomada após max_tokens/timeout/pause_turn (header resumption-2026-10-08)",
+            "published_date": "2026-12-22",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-23",
+            "id": "claude-tag-api-credentials-domains-beta-dec22",
+            "title": "Claude Tag API (beta) gerencia credenciais e domínios permitidos/bloqueados do Bundle (Enterprise, escopo write:claude_tag)",
+            "published_date": "2026-12-22",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "date_reported": "2026-12-23",
+            "id": "enterprise-usage-cost-reports-null-fields-dec22",
+            "title": "Platform 22/dez — campos model/product/context_window podem ser null nos relatórios de custo/uso Enterprise (desde 1/nov); custos aparecem durante o mês, refazer extração de nov/dez",
+            "published_date": "2026-12-22",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
         {
             "date_reported": "2026-12-22",
             "id": "claude-opus-5-6-sonnet-5-6-ga-dec21",
@@ -391,34 +419,6 @@
             "id": "analytics-compliance-api-projects-sonnet45-retired-opus48-fast-removed-nov30",
             "title": "Platform 30/nov — Analytics API /v1/organizations/analytics/projects, Compliance API cobre novos projects (is_coordinated, chan_), Sonnet 4.5 aposentado (erro na API), fast mode do Opus 4.8 removido (erro)",
             "published_date": "2026-11-30",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-12-01",
-            "id": "projects-beta-team-enterprise-default-on-dec9-nov30",
-            "title": "Projects (beta) nova versão para Team/Enterprise — owner ativa em Organization settings; Team ativa por padrão em 9/dez salvo 'Keep disabled'",
-            "published_date": "2026-11-30",
-            "url": "https://support.claude.com/en/articles/12138966-release-notes"
-        },
-        {
-            "date_reported": "2026-12-01",
-            "id": "claude-code-2-1-333-review-md-builtin-plugins-tab-spend-limit-nov30",
-            "title": "Claude Code 2.1.333 — /code-review segue REVIEW.md da branch padrão, aba Built-in em /plugin (mostra o que a org trava), gateway 429 com spend_limit_reached, SDK encerra background ao sumir o host, --allowedTools exige lista em um valor, 163 fixes",
-            "published_date": "2026-11-30",
-            "url": "https://code.claude.com/docs/en/changelog"
-        },
-        {
-            "date_reported": "2026-11-26",
-            "id": "enterprise-frontier-safeguards-zdr-beta-nov23",
-            "title": "Enterprise Frontier Safeguards (EFS) em beta — Zero Data Retention para organizações elegíveis; webhooks external_storage.failed/recovered (beta)",
-            "published_date": "2026-11-23",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-            "date_reported": "2026-11-26",
-            "id": "claude-opus-4-5-deprecated-retire-jan22-2027",
-            "title": "Claude Opus 4.5 depreciado — retirada da API em 22/jan/2027; migrar para Opus 5.5",
-            "published_date": "2026-11-23",
             "url": "https://platform.claude.com/docs/en/release-notes/overview"
         }
     ]
